@@ -1,8 +1,9 @@
 class Solution {
     public int maxSubArray(int[] nums) {
+        int n=nums.length;
         int sum=nums[0];
-        int maxsum=nums[0];
-        for(int i=1;i<nums.length;i++){
+        int maxsum=sum;
+        for(int i=1;i<n;i++){
             sum=Math.max(nums[i],sum+nums[i]);
             maxsum=Math.max(sum,maxsum);
         }
